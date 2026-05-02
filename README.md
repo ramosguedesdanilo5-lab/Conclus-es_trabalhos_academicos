@@ -1,0 +1,1 @@
+O desafio ocorre na empresa XXXXXXXXXX, que enfrenta problemas devido à avaliação manual dos alunos, gerando inconsistências e erros. A situação envolve a necessidade de desenvolver um sistema capaz de calcular automaticamente a média dos estudantes e determinar sua situação final (aprovado, recuperação ou reprovado), com base em critérios definidos de notas e frequência.
